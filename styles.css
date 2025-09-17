@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #D5E1EF;
+
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+
+.qr-component-container {
+    background-color: #FFFFFF;
+    margin: 0 auto;
+
+    width: 320px;
+    height: 499px;
+
+    text-align: center;
+}
+
+.qr-component-container img {
+    width: 288px;
+    height: 288px;
+
+    margin: 15px 0;
+}
+
+.qr-component-container,
+img {
+    border-radius: 15px;
+}
+
+.description {
+    margin:  0 15px;
+}
+
+.title {
+    font-size: 18px;
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+
+    padding: 5px 12px;
+    margin: 10px 0;
+}
+
+.text {
+    font-size: 15px;
+    color: hsl(216, 15%, 48%);
+    font-weight: 400;
+
+    padding: 5px 10px;
+}
